@@ -1536,3 +1536,56 @@ XLP en corrección amplia — múltiples S1 simultáneos son señal de sector, n
 
 ---
 
+## 2026-W47
+
+**Run:** 2026-11-21T01:21:32.611Z
+**Escaneados:** 364 | **S2:** 1 | **S2D:** 6 | **S1:** 18
+
+### S2 PURA — ATENCIÓN (entrada limpia)
+| Ticker | Sector | T | HR% | AO | AC | Price% | Señal |
+|--------|--------|---|-----|-----|-----|--------|-------|
+| ERAS | XBI | 2 | —% | -1.054 | 0.032 | 61% | 2026-11-20 |
+
+**Reddit (Xpoz):**
+- 🔥 `ERAS` HIGH (25 posts) — "[Online][Mage: The Awakening 2e][Werewolf: The Forsaken][PAI…"
+- 🔥 `ALB` HIGH (25 posts) — "Ciupitura strat antiaderent Tefal Optigrill XL dupa 3-4 util…"
+- 🔥 `MOS` HIGH (25 posts) — "My opinion on scene"
+- 🔥 `CC` HIGH (25 posts) — "Just Wow!! 1/1 CC"
+- 🔥 `MGM` HIGH (25 posts) — "A24's 'ELDEN RING' has become the biggest movie to ever go o…"
+- 🔥 `IMVT` HIGH (25 posts) — "Breakout Ultra Tight – Top 6 Signals for Jul 07, 2026"
+- 🔥 `SRRK` HIGH (25 posts) — "Analyst Ratings — September 24, 2026 — After Hours — Last 12…"
+
+### S2 DEGRADADA — POTENCIAL (movimiento adelantado)
+| Ticker | Sector | T | HR% | AO | AC | Price% | Señal |
+|--------|--------|---|-----|-----|-----|--------|-------|
+| ALB | XLB | 2 | —% | -45.885 | 0.093 | 18% | 2026-11-20 |
+| MOS | XLB | 2 | —% | -2.625 | 0.536 | 4% | 2026-11-20 |
+| CC | XLB | 2 | —% | -5.211 | 0.034 | 4% | 2026-11-20 |
+| MGM | XLY | 2 | —% | -8.746 | 0.935 | 25% | 2026-11-20 |
+| IMVT | IBB | 2 | —% | -3.019 | 0.079 | 58% | 2026-11-20 |
+| SRRK | XBI | 2 | —% | -4.298 | 0.855 | 69% | 2026-11-20 |
+
+### NIVEL 1 — OBSERVACIÓN (S1)
+| Ticker | Sector | T | HR% | Price% | Señal |
+|--------|--------|---|-----|--------|-------|
+| FMC | XLB | 2 | —% | 0% | 2026-11-20 |
+| INTC | XLK | 2 | —% | 28% | 2026-11-20 |
+| QCOM | XLK | 2 | —% | 19% | 2026-11-20 |
+| T | XLC | 2 | —% | 19% | 2026-11-20 |
+| ARE | XLRE | 2 | —% | 0% | 2026-11-20 |
+| ACAD | XBI | 2 | —% | 17% | 2026-11-20 |
+| VKTX | XBI | 2 | —% | 8% | 2026-11-20 |
+| VRT | XLI | 2 | —% | 34% | 2026-11-20 |
+| AM | XLE | 2 | —% | 58% | 2026-11-20 |
+| BAC | XLF | 2 | —% | 42% | 2026-11-20 |
+| MS | XLF | 2 | —% | 53% | 2026-11-20 |
+| SCHW | XLF | 2 | —% | 49% | 2026-11-20 |
+| NTRS | XLF | 2 | —% | 72% | 2026-11-20 |
+| AVGO | XLK | 2 | —% | 53% | 2026-11-20 |
+| MPWR | XLK | 2 | —% | 58% | 2026-11-20 |
+| STX | XLK | 2 | —% | 39% | 2026-11-20 |
+| TVTX | XBI | 2 | —% | 63% | 2026-11-20 |
+| MDGL | XBI | 2 | —% | 34% | 2026-11-20 |
+
+---
+
